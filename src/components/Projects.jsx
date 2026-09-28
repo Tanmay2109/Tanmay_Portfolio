@@ -1,5 +1,5 @@
 import React from "react";
-import { Stethoscope, Vote, Eye, ExternalLink } from "lucide-react";
+import { Wallet, Vote, Eye, ExternalLink } from "lucide-react";
 
 const Projects = () => {
   const projects = [
@@ -22,14 +22,14 @@ const Projects = () => {
       ),
     },
     {
-      category: "AI / HEALTHCARE",
-      title: "MedBot (Medical Chatbot)",
+      category: "FINTECH / AI",
+      title: "Hisaab (Finance Manager)",
       description:
-        "A chatbot to answer basic medical queries using text input, built with vanilla JavaScript, HTML, CSS, and Google APIs for responses.",
-      tags: ["JavaScript", "HTML/CSS", "Google APIs"],
-      link: null,
+        "Built a full-stack finance app for expense tracking, budgeting and AI-powered insights.",
+      tags: ["React", "TypeScript", "Node.js", "Firebase", "Gemini AI"],
+      link: "https://merahisaab.netlify.app",
       icon: (
-        <Stethoscope
+        <Wallet
           size={64}
           className="project-folder"
           style={{

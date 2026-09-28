@@ -9,7 +9,7 @@ const prebuiltQnA = [
   { q: "What are your hobbies?", a: "I am a certified Tabla player (Madhyama Poorna Cleared) and love engaging in music alongside technology!" },
   { q: "How can I contact Tanmay?", a: "You can reach out to me via email at tanmaypatil2109@gmail.com, or directly through my LinkedIn profile linked in the navigation and footer!" },
   { q: "Where is Tanmay studying currently?", a: "I am currently pursuing my B.Tech in Computer Science and Engineering (IoT) with a minor in Instrumentation at YCCE, Nagpur (Expected 2027)." },
-  { q: "What's his GitHub URL?", a: "My GitHub is https://github.com/Tanmay2109! You can find the source code for my MedBot and Inventory Management system there." }
+  { q: "What's his GitHub URL?", a: "My GitHub is https://github.com/Tanmay2109! You can find the source code for my Hisaab Project and Inventory Management system there." }
 ];
 
 const Chatbot = () => {
