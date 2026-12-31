@@ -22,8 +22,8 @@ const About = () => {
 
             <div className="stats-container">
               <div className="stat-box glass-panel">
-                <span className="stat-number">7.78</span>
-                <span className="stat-text">CGPA (6th sem)</span>
+                <span className="stat-number">8.05</span>
+                <span className="stat-text">CGPA (7th sem)</span>
               </div>
               <div className="stat-box glass-panel">
                 <span className="stat-number">03</span>
